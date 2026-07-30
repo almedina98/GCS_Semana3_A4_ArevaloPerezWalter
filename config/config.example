@@ -1,0 +1,11 @@
+# config.example — plantilla de configuración (E-commerce)
+# Copiar como config.local y NO subir config.local al repositorio.
+
+APP_ENV=development
+CATALOG_SEARCH_TIMEOUT_MS=2000
+CATALOG_CACHE_TTL_SECONDS=60
+PAYMENT_GATEWAY_URL=https://sandbox.payments.example.com
+PAYMENT_GATEWAY_TIMEOUT_MS=5000
+MAX_CART_ITEMS=50
+PASSWORD_HASH_ALGORITHM=bcrypt
+SESSION_EXPIRATION_MINUTES=30
