@@ -34,3 +34,4 @@ Cada requisito de este documento se referencia desde `/tests` (casos de
 prueba) y desde `Lifecycle_Impact.md` cuando se evalúa el impacto de un
 cambio. Todo commit que modifique un EC relacionado con un requisito debe
 citar el ID del requisito (ej. `feat: valida RNF-01 en búsqueda de catálogo`).
+<!-- revisado -->
