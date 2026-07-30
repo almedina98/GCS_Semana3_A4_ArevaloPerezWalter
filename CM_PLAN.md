@@ -36,3 +36,5 @@ Cada EC de la tabla anterior cumple:
 Se evaluaron y **no** se consideran EC porque no afectan al producto ni son
 auditables por sí mismos: notas personales de reuniones, borradores de
 correos internos, y archivos temporales de IDE (`.vscode/`, `__pycache__/`).
+<!-- revisado -->
+
