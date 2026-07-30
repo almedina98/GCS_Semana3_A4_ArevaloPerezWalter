@@ -23,3 +23,4 @@ Se adopta el modelo **ISO/IEC 25010**. De sus 8 características se trabajan
    mediante revisión de `/config` y `/src` en cada línea base. Es crítica
    porque una fuga de credenciales compromete la confianza del cliente y
    tiene implicaciones legales.
+   <!-- revisado -->
