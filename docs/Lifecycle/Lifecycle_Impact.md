@@ -32,3 +32,4 @@ ya hubo impacto real en usuarios (pérdida de ventas por lentitud). Esto es
 justamente lo que la Gestión de la Configuración busca evitar: al tener EC
 versionados y trazables desde el requisito hasta la prueba, el cambio se
 detecta y controla antes de escalar en costo.
+<!-- revisado -->
